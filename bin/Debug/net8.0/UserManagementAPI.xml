@@ -1,0 +1,68 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>UserManagementAPI</name>
+    </assembly>
+    <members>
+        <member name="M:UserManagementApi.Controllers.UserController.GetAllUsers">
+            <summary>
+            Get all users
+            </summary>
+            <remarks>
+            Retrieves a list of all users in the system.
+            </remarks>
+            <returns>A list of all users</returns>
+            <response code="200">Returns the list of users</response>
+            <response code="500">Internal server error</response>
+        </member>
+        <member name="M:UserManagementApi.Controllers.UserController.GetUser(System.Int32)">
+            <summary>
+            Get user by ID
+            </summary>
+            <remarks>
+            Retrieves a specific user by their unique identifier.
+            </remarks>
+            <param name="id">The unique identifier of the user</param>
+            <returns>The requested user</returns>
+            <response code="200">Returns the user</response>
+            <response code="404">User not found</response>
+        </member>
+        <member name="M:UserManagementApi.Controllers.UserController.CreateUser(UserManagementApi.Models.User)">
+            <summary>
+            Create a new user
+            </summary>
+            <remarks>
+            Creates a new user with the provided information.
+            </remarks>
+            <param name="user">The user object containing the user details</param>
+            <returns>The newly created user</returns>
+            <response code="201">User created successfully</response>
+            <response code="400">Invalid user data</response>
+        </member>
+        <member name="M:UserManagementApi.Controllers.UserController.UpdateUser(System.Int32,UserManagementApi.Models.User)">
+            <summary>
+            Update an existing user
+            </summary>
+            <remarks>
+            Updates an existing user's information by their unique identifier.
+            </remarks>
+            <param name="id">The unique identifier of the user to update</param>
+            <param name="user">The user object with updated information</param>
+            <returns>The updated user</returns>
+            <response code="200">User updated successfully</response>
+            <response code="404">User not found</response>
+        </member>
+        <member name="M:UserManagementApi.Controllers.UserController.DeleteUser(System.Int32)">
+            <summary>
+            Delete a user
+            </summary>
+            <remarks>
+            Deletes a user from the system by their unique identifier.
+            </remarks>
+            <param name="id">The unique identifier of the user to delete</param>
+            <returns>No content on success</returns>
+            <response code="204">User deleted successfully</response>
+            <response code="404">User not found</response>
+        </member>
+    </members>
+</doc>
